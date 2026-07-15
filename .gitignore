@@ -1,0 +1,18 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# SSH/private keys
+terra-key-ec2
+*.pem
+*.key
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
